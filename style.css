@@ -29,8 +29,9 @@ img{max-width:100%;height:auto;display:block}
 .app h1{font-size:clamp(42px,6vw,64px)}
 .app p{font-size:20px}
 .lead{font-size:clamp(20px,2.2vw,25px);line-height:1.4;max-width:27em}
-.get{display:inline-flex;align-items:center;min-height:52px;padding:0 26px;margin:28px 0 14px;border-radius:26px;background:#fff;color:#1b2033;font-weight:700;text-decoration:none}
-.get:hover{background:#e6eaff}
+/* Apple's official badge: keep it unmodified, at least 40px tall, with clear space of a quarter of its height. */
+.get{display:block;width:max-content;margin:28px 0 20px}
+.get img{width:auto;height:56px}
 .fine{font-size:16px}
 .phones{display:flex;justify-content:center;align-self:end;height:clamp(380px,42vw,520px);overflow:hidden}
 .phones img{width:min(calc(50% - 8px),280px);height:max-content;flex:none;border-radius:13.5%/6.4%}
